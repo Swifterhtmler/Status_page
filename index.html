@@ -77,6 +77,16 @@
       }
    } 
 
+
+   function whatDay() {
+      let CurrentDate = new Date();
+      let CurrentDay = CurrentDate.getDay();
+      
+      return CurrentDay;
+
+   }
+
+
    document.addEventListener("keydown", (event) => {
       if (event.key === "q") {
          event.preventDefault()
@@ -148,7 +158,17 @@
             // ooutputin stylelit
             displayDivInfo.style.display = "block";
             locationText.style.display = "none";
-            displayDivInfo.style.display = "none";
+            let new_Date = whatDay()
+
+            if (new_Date == 3) {
+               displayDivInfo.innerHTML = "Kello 10.00 - 17.00";
+            } else if (new_Date == 5) {
+               displayDivInfo.innerHTML = "Kello 12.30 - 16.00";
+            } else {
+               displayDivInfo.style.display = "none";
+            }
+
+
             displayDivInfo.style.fontSize = "2.0rem";
 
             // displaydivinfo stylit;
