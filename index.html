@@ -51,8 +51,8 @@
             let cleanData = data.status.replaceAll('"', '')
             output.textContent = cleanData;
             
-            display
             displayDivInfo.classList.remove("neon-active-div");
+            output.classList.remove('neon-active-div');
             output.classList.remove("neon-active");
 
          }
@@ -60,7 +60,6 @@
          console.error("Error fetching status:", error);
       }
    }
-
 
    function toggle() {
       if (window.getComputedStyle(edit).display == "none") {
