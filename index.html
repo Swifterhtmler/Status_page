@@ -57,6 +57,25 @@
             output.classList.remove('neon-active-div');
             output.classList.remove("neon-active");
             displayDivInfo.style.display = "none";
+           } else {
+              displayDivInfo.style.display = "block";
+            locationText.style.display = "none";
+            let new_Date = whatDay()
+
+            if (new_Date == 3) {
+               displayDivInfo.innerHTML = "Kello 10.00 - 17.00";
+            } else if (new_Date == 5) {
+               displayDivInfo.innerHTML = "Kello 12.30 - 16.00";
+            } else {
+               displayDivInfo.style.display = "none";
+            }
+
+
+            displayDivInfo.style.fontSize = "2.0rem";
+
+               
+            output.classList.add("neon-active");
+            displayDivInfo.classList.add("neon-active-div");
            }
 
          }
