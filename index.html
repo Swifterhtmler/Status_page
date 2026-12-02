@@ -50,6 +50,10 @@
          if (data.status) {
             let cleanData = data.status.replaceAll('"', '')
             output.textContent = cleanData;
+            
+            display
+            displayDivInfo.classList.remove("neon-active-div");
+            output.classList.remove("neon-active");
 
          }
       } catch (error) {
